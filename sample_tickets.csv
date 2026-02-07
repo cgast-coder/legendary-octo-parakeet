@@ -1,0 +1,28 @@
+ticket_id,created_at,handle_time,subject,status,assignee
+10001,2025-01-05T09:12:00Z,45.3,Account login issues after password reset,solved,Alice
+10002,2025-01-10T14:30:00Z,12.0,How to update billing info,solved,Bob
+10003,2025-02-02T08:45:00Z,38.7,Integration API returning 500 errors,open,Charlie
+10004,2025-02-14T11:20:00Z,5.5,Where is my invoice?,closed,Alice
+10005,2025-03-01T16:00:00Z,22.1,Data export timing out for large datasets,pending,Diana
+10006,2025-03-15T10:10:00Z,67.2,Migration assistance from legacy platform,solved,Charlie
+10007,2025-04-02T13:55:00Z,15.0,Question about pricing tiers,closed,Bob
+10008,2025-04-18T09:30:00Z,29.4,SSO configuration not working with Okta,solved,Eve
+10009,2025-05-05T07:20:00Z,8.3,Password reset request,closed,Alice
+10010,2025-05-20T15:45:00Z,51.6,Custom report builder crashing on save,open,Frank
+10011,2025-06-01T12:00:00Z,120.5,Full platform onboarding and training,solved,Charlie
+10012,2025-06-15T08:10:00Z,19.9,Webhook delivery delays,solved,Diana
+10013,2025-07-03T14:25:00Z,33.0,Role-based access control setup,pending,Eve
+10014,2025-07-22T09:50:00Z,7.2,How to cancel subscription,closed,Bob
+10015,2025-08-10T11:15:00Z,42.8,Database connection pool exhaustion,solved,Frank
+10016,2025-08-25T16:40:00Z,25.3,Email notification templates not rendering,solved,Alice
+10017,2025-09-08T10:00:00Z,18.0,Feature request: dark mode,closed,Diana
+10018,2025-09-30T13:30:00Z,55.9,Multi-tenant data isolation audit,open,Charlie
+10019,2025-10-12T08:45:00Z,31.7,SAML certificate renewal process,solved,Eve
+10020,2025-10-28T15:20:00Z,14.5,Invoice discrepancy question,closed,Bob
+10021,2025-11-05T09:00:00Z,88.3,Complete API integration debugging,solved,Frank
+10022,2025-11-18T11:30:00Z,21.0,Search indexing delays in production,pending,Diana
+10023,2025-12-01T14:15:00Z,46.2,Year-end compliance report generation,open,Charlie
+10024,2025-12-15T10:50:00Z,9.8,How to add team members,closed,Alice
+10025,2025-12-28T16:00:00Z,35.4,Performance degradation during peak hours,open,Frank
+10026,2024-11-15T09:00:00Z,60.0,Legacy system ticket (not 2025),solved,Bob
+10027,2024-12-20T14:30:00Z,25.0,Another 2024 ticket,closed,Alice
